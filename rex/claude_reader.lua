@@ -8,7 +8,7 @@
 
 local M = {}
 
-local here = debug.getinfo(1, "S").source:sub(2):match("(.*/)rex/") or "./"
+local here = debug.getinfo(1, "S").source:gsub("^@", ""):match("(.*/)rex/") or "./"
 
 function M.setup(opts)
   opts = opts or {}
