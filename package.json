@@ -1,0 +1,12 @@
+{
+  "name": "rex-claude-reader",
+  "version": "0.1.0",
+  "description": "Read Claude Code sessions in proportional type, drawn in a Rex pane with the Kitty graphics protocol",
+  "type": "module",
+  "bin": { "claude-reader": "reader.mjs" },
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^18.4.0",
+    "playwright-core": "^1.65.1"
+  }
+}
